@@ -50,7 +50,7 @@ function renderPublicaciones() {
         </p>
 
         <button class="btn-like btn btn-outline-danger btn-sm w-100 mb-2" data-index="${index}">
-          ❤️ Me gusta <span class="like-count">${publi.likes}</span>
+          Me gusta <span class="like-count">${publi.likes}</span>
         </button>
 
         <button class="btn-delete btn btn-danger btn-sm w-100" data-index="${index}">
