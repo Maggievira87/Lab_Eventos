@@ -54,7 +54,7 @@ function renderPublicaciones() {
         </button>
 
         <button class="btn-delete btn btn-danger btn-sm w-100" data-index="${index}">
-          🗑 Eliminar
+           Eliminar
         </button>
       </div>
     `;
